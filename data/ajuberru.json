@@ -1,0 +1,730 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "code": "AB-BRR-001",
+      "slug": "ab-brr-001",
+      "name": "Kelurahan Sepe’e",
+      "shortName": "Sepe’e",
+      "area": "Kelurahan Sepe’e, Kabupaten Barru",
+      "scientificName": "Lannea coromandelica (Houtt.) Merr.",
+      "summary": "Pohon Aju Berru yang teridentifikasi di Kelurahan Sepe’e, salah satu dari tiga lokasi yang dicatat dalam penelitian AJUBERRU.",
+      "description": "Aju Berru (Lannea coromandelica (Houtt.) Merr.) didokumentasikan sebagai tumbuhan bernilai ekologis, historis, dan budaya. Profil AJUBERRU menghubungkan tiga lokasi keberadaan pohon, morfologi spesies, peta GIS, materi edukasi, narasi sejarah-budaya, dokumentasi visual, dan ruang validasi penelitian dalam satu platform Digital Heritage.",
+      "condition": "Terdokumentasi dalam penelusuran penelitian; kondisi kesehatan tiap individu tetap memerlukan pemeriksaan/validasi ahli lapangan.",
+      "conservationStatus": "Bahan AJUBERRU mencatat tiga lokasi keberadaan Aju Berru di Kabupaten Barru.",
+      "status": "Konten Digital Heritage terintegrasi — validasi ahli tetap dicatat per instrumen",
+      "validationStatus": "published",
+      "updated": "2026-11-26",
+      "tone": "forest",
+      "position": [
+        -4.3883333,
+        119.6472222
+      ],
+      "coordinateLabel": "119° 38′ 50″ BT · 4° 23′ 18″ LS",
+      "coordinatesAreApproximate": false,
+      "locationPhoto": {
+        "url": "/images/locations/lokasi-sepee.jpg",
+        "altText": "Dokumentasi lokasi pohon Aju Berru di Kelurahan Sepe’e.",
+        "caption": "Foto pengenal lokasi Kelurahan Sepe’e yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+        "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+        "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru."
+      },
+      "botany": {
+        "family": null,
+        "localNames": "Aju Berru",
+        "morphology": "Akar: sistem perakaran tunggang (tap root) yang kuat, dengan akar lateral menyebar luas untuk menopang pohon serta membantu penyerapan air dan unsur hara.\n\nBatang: pohon gugur berukuran sedang hingga besar, sekitar 5–25 meter; batang silindris dan tegak, kulit abu-abu hingga cokelat tua, kasar dan pada pohon tua dapat mengelupas. Batang yang terluka dapat mengeluarkan getah kemerahan.\n\nDaun: daun majemuk menyirip ganjil (imparipinnate), umumnya 5–11 anak daun; anak daun bulat telur hingga lonjong, ujung meruncing, dengan pertulangan menyirip.\n\nBunga: bunga kecil berwarna kuning kehijauan, uniseksual, tersusun dalam malai (panicle) atau tandan (raceme), dan dalam sumber disebut biasanya muncul lebih dahulu daripada daun muda.\n\nBuah: buah batu (drupe) berbentuk bulat telur hingga agak lonjong, sekitar 6–12 mm; hijau saat muda dan berubah merah hingga merah keunguan ketika masak, dengan satu biji keras.",
+        "ecology": "Karakter morfologi dalam bahan Digital Heritage menggambarkan adaptasi terhadap lingkungan tropis kering: akar tunggang membantu memperoleh air dari lapisan tanah lebih dalam, sifat menggugurkan daun membantu mengurangi kehilangan air pada musim kemarau, tajuk lebar memberi perlindungan dari paparan matahari, dan buah mendukung regenerasi melalui penyebaran biji oleh satwa.",
+        "culturalValue": "Dalam bahan Digital Heritage, Aju Berru ditempatkan sebagai simbol sejarah, identitas, persatuan, dan kebijaksanaan. Narasi La Sarewo mengaitkan pohon Aju Berru di sekitar Batu Allantireng/Pallantikang dengan pelantikan raja pertama Kerajaan Berru dan asal-usul penyebutan Berru yang kemudian berkembang menjadi Barru. Narasi ini perlu tetap disajikan bersama rujukan sumber dan proses validasi sejarah/budaya.",
+        "sourceReference": "Isi Platform Digital Heritage (1).docx — Kisah Asal-usul Nama Kabupaten Barru, Perjalanan Identitas Kabupaten Barru, Lokasi Keberadaan Aju Berru, dan Taksonomi/Morfologi Aju Berru.",
+        "lastSurvey": "2026",
+        "diameter": null,
+        "height": null
+      },
+      "panoramas": [
+        {
+          "id": 1,
+          "title": "Panorama demonstrasi Sepe’e",
+          "url": "/images/ajuberru-hero-panorama.png",
+          "fallbackUrl": "/images/ajuberru-hero-panorama.png",
+          "audioUrl": null,
+          "transcript": "Panorama ini adalah ilustrasi demonstrasi untuk menguji viewer 360°. Ganti melalui panel admin dengan foto panorama lapangan yang memiliki sumber, kredit, izin, dan status validasi.",
+          "isDemo": true,
+          "viewerConfig": {
+            "yaw": 0,
+            "hfov": 100,
+            "pitch": 0,
+            "autoRotate": 0
+          },
+          "hotspots": [
+            {
+              "id": 1,
+              "pitch": -5,
+              "yaw": 22,
+              "title": "Batang",
+              "body": "Hotspot siap diisi dengan deskripsi morfologi hasil observasi dan validasi ahli."
+            },
+            {
+              "id": 2,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Tajuk",
+              "body": "Hotspot siap diisi dengan kondisi tajuk dari dokumentasi lapangan."
+            },
+            {
+              "id": 13,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Daun & tajuk",
+              "body": "Daun dijelaskan majemuk menyirip ganjil; tajuk melebar. Detail kondisi tiap pohon tetap memerlukan dokumentasi lapangan."
+            },
+            {
+              "id": 3,
+              "pitch": 5,
+              "yaw": 115,
+              "title": "Sejarah",
+              "body": "Hotspot dapat menghubungkan pengguna dengan narasi sejarah dan sumber yang telah divalidasi."
+            },
+            {
+              "id": 4,
+              "pitch": -14,
+              "yaw": -92,
+              "title": "Lingkungan",
+              "body": "Hotspot dapat menjelaskan kondisi lingkungan dan konteks lokasi berdasarkan observasi lapangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "AB-BRR-002",
+      "slug": "ab-brr-002",
+      "name": "Taman Colliq Pujie",
+      "shortName": "Colliq Pujie",
+      "area": "Alun-alun Kota / Taman Colliq Pujie, Kabupaten Barru",
+      "scientificName": "Lannea coromandelica (Houtt.) Merr.",
+      "summary": "Pohon Aju Berru yang teridentifikasi di Taman Colliq Pujie, salah satu dari tiga lokasi yang dicatat dalam penelitian AJUBERRU.",
+      "description": "Aju Berru (Lannea coromandelica (Houtt.) Merr.) didokumentasikan sebagai tumbuhan bernilai ekologis, historis, dan budaya. Profil AJUBERRU menghubungkan tiga lokasi keberadaan pohon, morfologi spesies, peta GIS, materi edukasi, narasi sejarah-budaya, dokumentasi visual, dan ruang validasi penelitian dalam satu platform Digital Heritage.",
+      "condition": "Terdokumentasi dalam penelusuran penelitian; kondisi kesehatan tiap individu tetap memerlukan pemeriksaan/validasi ahli lapangan.",
+      "conservationStatus": "Bahan AJUBERRU mencatat tiga lokasi keberadaan Aju Berru di Kabupaten Barru.",
+      "status": "Konten Digital Heritage terintegrasi — validasi ahli tetap dicatat per instrumen",
+      "validationStatus": "published",
+      "updated": "2026-11-26",
+      "tone": "gold",
+      "position": [
+        -4.4138889,
+        119.6197222
+      ],
+      "coordinateLabel": "119° 37′ 11″ BT · 4° 24′ 50″ LS",
+      "coordinatesAreApproximate": false,
+      "locationPhoto": {
+        "url": "/images/locations/lokasi-colliq-pujie.jpg",
+        "altText": "Dokumentasi lokasi Aju Berru di Taman Colliq Pujie.",
+        "caption": "Foto pengenal lokasi Taman Colliq Pujie yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+        "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+        "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru."
+      },
+      "botany": {
+        "family": null,
+        "localNames": "Aju Berru",
+        "morphology": "Akar: sistem perakaran tunggang (tap root) yang kuat, dengan akar lateral menyebar luas untuk menopang pohon serta membantu penyerapan air dan unsur hara.\n\nBatang: pohon gugur berukuran sedang hingga besar, sekitar 5–25 meter; batang silindris dan tegak, kulit abu-abu hingga cokelat tua, kasar dan pada pohon tua dapat mengelupas. Batang yang terluka dapat mengeluarkan getah kemerahan.\n\nDaun: daun majemuk menyirip ganjil (imparipinnate), umumnya 5–11 anak daun; anak daun bulat telur hingga lonjong, ujung meruncing, dengan pertulangan menyirip.\n\nBunga: bunga kecil berwarna kuning kehijauan, uniseksual, tersusun dalam malai (panicle) atau tandan (raceme), dan dalam sumber disebut biasanya muncul lebih dahulu daripada daun muda.\n\nBuah: buah batu (drupe) berbentuk bulat telur hingga agak lonjong, sekitar 6–12 mm; hijau saat muda dan berubah merah hingga merah keunguan ketika masak, dengan satu biji keras.",
+        "ecology": "Karakter morfologi dalam bahan Digital Heritage menggambarkan adaptasi terhadap lingkungan tropis kering: akar tunggang membantu memperoleh air dari lapisan tanah lebih dalam, sifat menggugurkan daun membantu mengurangi kehilangan air pada musim kemarau, tajuk lebar memberi perlindungan dari paparan matahari, dan buah mendukung regenerasi melalui penyebaran biji oleh satwa.",
+        "culturalValue": "Dalam bahan Digital Heritage, Aju Berru ditempatkan sebagai simbol sejarah, identitas, persatuan, dan kebijaksanaan. Narasi La Sarewo mengaitkan pohon Aju Berru di sekitar Batu Allantireng/Pallantikang dengan pelantikan raja pertama Kerajaan Berru dan asal-usul penyebutan Berru yang kemudian berkembang menjadi Barru. Narasi ini perlu tetap disajikan bersama rujukan sumber dan proses validasi sejarah/budaya.",
+        "sourceReference": "Isi Platform Digital Heritage (1).docx — Kisah Asal-usul Nama Kabupaten Barru, Perjalanan Identitas Kabupaten Barru, Lokasi Keberadaan Aju Berru, dan Taksonomi/Morfologi Aju Berru.",
+        "lastSurvey": "2026",
+        "diameter": null,
+        "height": null
+      },
+      "panoramas": [
+        {
+          "id": 2,
+          "title": "Panorama demonstrasi Colliq Pujie",
+          "url": "/images/ajuberru-hero-panorama.png",
+          "fallbackUrl": "/images/ajuberru-hero-panorama.png",
+          "audioUrl": null,
+          "transcript": "Panorama ini adalah ilustrasi demonstrasi untuk menguji viewer 360°. Ganti melalui panel admin dengan foto panorama lapangan yang memiliki sumber, kredit, izin, dan status validasi.",
+          "isDemo": true,
+          "viewerConfig": {
+            "yaw": 0,
+            "hfov": 100,
+            "pitch": 0,
+            "autoRotate": 0
+          },
+          "hotspots": [
+            {
+              "id": 5,
+              "pitch": -5,
+              "yaw": 22,
+              "title": "Batang",
+              "body": "Hotspot siap diisi dengan deskripsi morfologi hasil observasi dan validasi ahli."
+            },
+            {
+              "id": 6,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Tajuk",
+              "body": "Hotspot siap diisi dengan kondisi tajuk dari dokumentasi lapangan."
+            },
+            {
+              "id": 14,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Daun & tajuk",
+              "body": "Daun dijelaskan majemuk menyirip ganjil; tajuk melebar. Detail kondisi tiap pohon tetap memerlukan dokumentasi lapangan."
+            },
+            {
+              "id": 7,
+              "pitch": 5,
+              "yaw": 115,
+              "title": "Sejarah",
+              "body": "Hotspot dapat menghubungkan pengguna dengan narasi sejarah dan sumber yang telah divalidasi."
+            },
+            {
+              "id": 8,
+              "pitch": -14,
+              "yaw": -92,
+              "title": "Lingkungan",
+              "body": "Hotspot dapat menjelaskan kondisi lingkungan dan konteks lokasi berdasarkan observasi lapangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "AB-BRR-003",
+      "slug": "ab-brr-003",
+      "name": "Taman Kantor Dinas Kehutanan",
+      "shortName": "Dinas Kehutanan",
+      "area": "Taman Kantor Dinas Kehutanan Kabupaten Barru",
+      "scientificName": "Lannea coromandelica (Houtt.) Merr.",
+      "summary": "Pohon Aju Berru yang teridentifikasi di taman Kantor Dinas Kehutanan Kabupaten Barru, salah satu dari tiga lokasi penelitian.",
+      "description": "Aju Berru (Lannea coromandelica (Houtt.) Merr.) didokumentasikan sebagai tumbuhan bernilai ekologis, historis, dan budaya. Profil AJUBERRU menghubungkan tiga lokasi keberadaan pohon, morfologi spesies, peta GIS, materi edukasi, narasi sejarah-budaya, dokumentasi visual, dan ruang validasi penelitian dalam satu platform Digital Heritage.",
+      "condition": "Terdokumentasi dalam penelusuran penelitian; kondisi kesehatan tiap individu tetap memerlukan pemeriksaan/validasi ahli lapangan.",
+      "conservationStatus": "Bahan AJUBERRU mencatat tiga lokasi keberadaan Aju Berru di Kabupaten Barru.",
+      "status": "Konten Digital Heritage terintegrasi — validasi ahli tetap dicatat per instrumen",
+      "validationStatus": "published",
+      "updated": "2026-11-26",
+      "tone": "blue",
+      "position": [
+        -4.4086111,
+        119.6202778
+      ],
+      "coordinateLabel": "119° 37′ 13″ BT · 4° 24′ 31″ LS",
+      "coordinatesAreApproximate": false,
+      "locationPhoto": {
+        "url": "/images/locations/lokasi-dinas-kehutanan.jpg",
+        "altText": "Dokumentasi lokasi pohon Aju Berru di Taman Kantor Dinas Kehutanan Kabupaten Barru.",
+        "caption": "Foto pengenal lokasi Taman Kantor Dinas Kehutanan yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+        "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+        "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru."
+      },
+      "botany": {
+        "family": null,
+        "localNames": "Aju Berru",
+        "morphology": "Akar: sistem perakaran tunggang (tap root) yang kuat, dengan akar lateral menyebar luas untuk menopang pohon serta membantu penyerapan air dan unsur hara.\n\nBatang: pohon gugur berukuran sedang hingga besar, sekitar 5–25 meter; batang silindris dan tegak, kulit abu-abu hingga cokelat tua, kasar dan pada pohon tua dapat mengelupas. Batang yang terluka dapat mengeluarkan getah kemerahan.\n\nDaun: daun majemuk menyirip ganjil (imparipinnate), umumnya 5–11 anak daun; anak daun bulat telur hingga lonjong, ujung meruncing, dengan pertulangan menyirip.\n\nBunga: bunga kecil berwarna kuning kehijauan, uniseksual, tersusun dalam malai (panicle) atau tandan (raceme), dan dalam sumber disebut biasanya muncul lebih dahulu daripada daun muda.\n\nBuah: buah batu (drupe) berbentuk bulat telur hingga agak lonjong, sekitar 6–12 mm; hijau saat muda dan berubah merah hingga merah keunguan ketika masak, dengan satu biji keras.",
+        "ecology": "Karakter morfologi dalam bahan Digital Heritage menggambarkan adaptasi terhadap lingkungan tropis kering: akar tunggang membantu memperoleh air dari lapisan tanah lebih dalam, sifat menggugurkan daun membantu mengurangi kehilangan air pada musim kemarau, tajuk lebar memberi perlindungan dari paparan matahari, dan buah mendukung regenerasi melalui penyebaran biji oleh satwa.",
+        "culturalValue": "Dalam bahan Digital Heritage, Aju Berru ditempatkan sebagai simbol sejarah, identitas, persatuan, dan kebijaksanaan. Narasi La Sarewo mengaitkan pohon Aju Berru di sekitar Batu Allantireng/Pallantikang dengan pelantikan raja pertama Kerajaan Berru dan asal-usul penyebutan Berru yang kemudian berkembang menjadi Barru. Narasi ini perlu tetap disajikan bersama rujukan sumber dan proses validasi sejarah/budaya.",
+        "sourceReference": "Isi Platform Digital Heritage (1).docx — Kisah Asal-usul Nama Kabupaten Barru, Perjalanan Identitas Kabupaten Barru, Lokasi Keberadaan Aju Berru, dan Taksonomi/Morfologi Aju Berru.",
+        "lastSurvey": "2026",
+        "diameter": null,
+        "height": null
+      },
+      "panoramas": [
+        {
+          "id": 3,
+          "title": "Panorama demonstrasi Dinas Kehutanan",
+          "url": "/images/ajuberru-hero-panorama.png",
+          "fallbackUrl": "/images/ajuberru-hero-panorama.png",
+          "audioUrl": null,
+          "transcript": "Panorama ini adalah ilustrasi demonstrasi untuk menguji viewer 360°. Ganti melalui panel admin dengan foto panorama lapangan yang memiliki sumber, kredit, izin, dan status validasi.",
+          "isDemo": true,
+          "viewerConfig": {
+            "yaw": 0,
+            "hfov": 100,
+            "pitch": 0,
+            "autoRotate": 0
+          },
+          "hotspots": [
+            {
+              "id": 9,
+              "pitch": -5,
+              "yaw": 22,
+              "title": "Batang",
+              "body": "Hotspot siap diisi dengan deskripsi morfologi hasil observasi dan validasi ahli."
+            },
+            {
+              "id": 10,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Tajuk",
+              "body": "Hotspot siap diisi dengan kondisi tajuk dari dokumentasi lapangan."
+            },
+            {
+              "id": 15,
+              "pitch": 28,
+              "yaw": -12,
+              "title": "Daun & tajuk",
+              "body": "Daun dijelaskan majemuk menyirip ganjil; tajuk melebar. Detail kondisi tiap pohon tetap memerlukan dokumentasi lapangan."
+            },
+            {
+              "id": 11,
+              "pitch": 5,
+              "yaw": 115,
+              "title": "Sejarah",
+              "body": "Hotspot dapat menghubungkan pengguna dengan narasi sejarah dan sumber yang telah divalidasi."
+            },
+            {
+              "id": 12,
+              "pitch": -14,
+              "yaw": -92,
+              "title": "Lingkungan",
+              "body": "Hotspot dapat menjelaskan kondisi lingkungan dan konteks lokasi berdasarkan observasi lapangan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": 4,
+      "type": "research",
+      "slug": "metode-pengembangan-ajuberru",
+      "title": "Metode Pengembangan AJUBERRU",
+      "excerpt": "Platform dikembangkan menggunakan Research and Development dengan model ADDIE.",
+      "body": "Pengembangan AJUBERRU menggunakan metode Research and Development (R&D) dengan model ADDIE: Analysis, Design, Development, Implementation, dan Evaluation.",
+      "sourceKind": "written-source",
+      "sourceReference": "AJUBERRU-BRIN 2026, Metodologi Penelitian.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 3,
+      "type": "conservation",
+      "slug": "konservasi-digital-aju-berru",
+      "title": "Mengapa Konservasi Digital Dibutuhkan",
+      "excerpt": "Dokumentasi digital menghubungkan lokasi, morfologi, sejarah-budaya, pembelajaran, dan partisipasi dalam satu platform.",
+      "body": "AJUBERRU menggabungkan Virtual Tour 360°, pemetaan GIS, informasi ilmiah, narasi sejarah-budaya, galeri dokumentasi, materi edukasi, dan modul penelitian. Media panorama lapangan asli tetap harus menggantikan panorama demonstrasi sebelum publikasi final Virtual Tour.",
+      "sourceKind": "field-observation",
+      "sourceReference": "AJUBERRU-BRIN 2026 dan Isi Platform Digital Heritage (1).docx.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 2,
+      "type": "culture",
+      "slug": "warisan-biokultural-aju-berru",
+      "title": "Aju Berru sebagai Warisan Biokultural",
+      "excerpt": "Keanekaragaman hayati, sejarah, budaya, dan pengetahuan lokal dipertemukan dalam satu pendekatan konservasi.",
+      "body": "Dalam bahan Digital Heritage, Aju Berru ditempatkan sebagai simbol sejarah, identitas, persatuan, dan kebijaksanaan. Narasi La Sarewo mengaitkan pohon Aju Berru di sekitar Batu Allantireng/Pallantikang dengan pelantikan raja pertama Kerajaan Berru dan asal-usul penyebutan Berru yang kemudian berkembang menjadi Barru. Narasi ini perlu tetap disajikan bersama rujukan sumber dan proses validasi sejarah/budaya.",
+      "sourceKind": "written-source",
+      "sourceReference": "AJUBERRU-BRIN 2026 dan Isi Platform Digital Heritage (1).docx.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 7,
+      "type": "research",
+      "slug": "morfologi-aju-berru",
+      "title": "Taksonomi dan Morfologi Aju Berru",
+      "excerpt": "Ringkasan ciri akar, batang, daun, bunga, buah, dan nilai adaptif Lannea coromandelica (Houtt.) Merr. dari bahan Digital Heritage.",
+      "body": "Akar: sistem perakaran tunggang (tap root) yang kuat, dengan akar lateral menyebar luas untuk menopang pohon serta membantu penyerapan air dan unsur hara.\n\nBatang: pohon gugur berukuran sedang hingga besar, sekitar 5–25 meter; batang silindris dan tegak, kulit abu-abu hingga cokelat tua, kasar dan pada pohon tua dapat mengelupas. Batang yang terluka dapat mengeluarkan getah kemerahan.\n\nDaun: daun majemuk menyirip ganjil (imparipinnate), umumnya 5–11 anak daun; anak daun bulat telur hingga lonjong, ujung meruncing, dengan pertulangan menyirip.\n\nBunga: bunga kecil berwarna kuning kehijauan, uniseksual, tersusun dalam malai (panicle) atau tandan (raceme), dan dalam sumber disebut biasanya muncul lebih dahulu daripada daun muda.\n\nBuah: buah batu (drupe) berbentuk bulat telur hingga agak lonjong, sekitar 6–12 mm; hijau saat muda dan berubah merah hingga merah keunguan ketika masak, dengan satu biji keras.\n\nNilai adaptif: Karakter morfologi dalam bahan Digital Heritage menggambarkan adaptasi terhadap lingkungan tropis kering: akar tunggang membantu memperoleh air dari lapisan tanah lebih dalam, sifat menggugurkan daun membantu mengurangi kehilangan air pada musim kemarau, tajuk lebar memberi perlindungan dari paparan matahari, dan buah mendukung regenerasi melalui penyebaran biji oleh satwa.",
+      "sourceKind": "written-source",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4: Taksonomi dan Morfologi Aju Berru.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 6,
+      "type": "history",
+      "slug": "perjalanan-identitas-kabupaten-barru",
+      "title": "Perjalanan Identitas Kabupaten Barru",
+      "excerpt": "Garis besar perjalanan dari Kerajaan Berru, masa empat kerajaan, pemerintahan kolonial, kemerdekaan, hingga pembentukan Kabupaten Barru.",
+      "body": "Bahan Digital Heritage menempatkan sejarah Kabupaten Barru berakar pada Kerajaan Berru dan tradisi mengenai La Sarewo sebagai raja pertama. Wilayah Kabupaten Barru masa lampau juga dikaitkan dengan empat kerajaan: Berru, Tanete, Soppeng Riaja, dan Mallusetasi.\n\nPada masa kolonial Belanda, struktur kerajaan mengalami perubahan melalui pembentukan Onder Afdeling Barru di bawah Afdeling Parepare. Beberapa kerajaan tetap diakui sebagai Zelf Bestuur atau Swapraja dengan kewenangan internal yang berada dalam pengawasan kolonial.\n\nSetelah kemerdekaan Indonesia, wilayah-wilayah swapraja secara bertahap diintegrasikan ke dalam pemerintahan Republik Indonesia. Bahan sumber mengaitkan pembentukan daerah otonom dengan Undang-Undang Nomor 29 Tahun 1959 dan mencatat 20 Februari 1960 sebagai hari lahir Kabupaten Daerah Tingkat II Barru.\n\nDalam rangkaian identitas daerah tersebut, Aju Berru, Batu Allantireng, dan warisan empat kerajaan tetap diposisikan sebagai bagian penting dari sejarah dan budaya Kabupaten Barru.",
+      "sourceKind": "written-source",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 2: Perjalanan Identitas Kabupaten Barru.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 5,
+      "type": "history",
+      "slug": "legenda-la-sarewo-dan-lahirnya-kerajaan-berru",
+      "title": "Legenda La Sarewo dan Lahirnya Kerajaan Berru",
+      "excerpt": "Kisah asal-usul nama Barru dalam bahan Digital Heritage menghubungkan Ajarengnge, Bujung Waranie, La Sarewo, Batu Allantireng, dan pohon Aju Berru.",
+      "body": "Bahan Digital Heritage menceritakan wilayah pegunungan subur bernama Ajarengnge dan sebuah sumur yang dikenal sebagai Bujung Waranie. La Sarewo, yang disebut sebagai keturunan Manurung ri Jangang-jangang, datang bersama pengikutnya dan bekerja bersama masyarakat membuka lahan pertanian serta mengembangkan kehidupan setempat.\n\nDalam kisah tersebut, para tetua adat kemudian mengangkat La Sarewo sebagai pemimpin. Pelantikan berlangsung di Batu Allantireng atau Batu Pallantikang, di dekat sebuah pohon besar yang dikenal sebagai Aju Berru. Pohon itu digambarkan sebagai saksi pelantikan dan simbol naungan bagi masyarakat.\n\nKerajaan baru kemudian disebut Kerajaan Berru, mengambil nama dari Aju Berru yang tumbuh di sekitar tempat pelantikan. Seiring perkembangan zaman, penyebutan Berru diceritakan berubah menjadi Barru. Narasi tersebut menempatkan Aju Berru bukan hanya sebagai tumbuhan, melainkan sebagai simbol sejarah, identitas, persatuan, kebijaksanaan, dan warisan budaya.\n\nPesan moral yang dicantumkan dalam bahan sumber menekankan kerja sama masyarakat, penghormatan terhadap alam, keberanian, dan kewajiban menjaga warisan leluhur.",
+      "sourceKind": "written-source",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 1: Kisah Asal-usul Nama Kabupaten Barru — Legenda La Sarewo dan Lahirnya Kerajaan Berru.",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": 1,
+      "type": "history",
+      "slug": "aju-berru-identitas-kabupaten-barru",
+      "title": "Aju Berru dan Identitas Kabupaten Barru",
+      "excerpt": "Ringkasan hubungan Aju Berru dengan sejarah penamaan Kabupaten Barru berdasarkan dokumen penelitian.",
+      "body": "Aju Berru (Lannea coromandelica) diposisikan dalam penelitian sebagai salah satu kearifan lokal dan identitas Kabupaten Barru. Keberadaan pohon ini berkaitan erat dengan penamaan daerah, sehingga pelestariannya tidak hanya menyangkut biodiversitas tetapi juga memori sejarah dan identitas lokal. AJUBERRU mendokumentasikan hubungan tersebut melalui peta, profil, materi edukasi, dan media digital.",
+      "sourceKind": "written-source",
+      "sourceReference": "AJUBERRU-BRIN 2026, Pendahuluan 1.1.",
+      "publishedAt": "2026-08-15"
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "slug": "mengenal-aju-berru",
+      "title": "Mengenal Aju Berru",
+      "summary": "Mengenal Aju Berru sebagai tumbuhan bernilai historis, budaya, dan ekologis di Kabupaten Barru.",
+      "body": "Aju Berru (Lannea coromandelica (Houtt.) Merr.) didokumentasikan sebagai tumbuhan bernilai ekologis, historis, dan budaya. Profil AJUBERRU menghubungkan tiga lokasi keberadaan pohon, morfologi spesies, peta GIS, materi edukasi, narasi sejarah-budaya, dokumentasi visual, dan ruang validasi penelitian dalam satu platform Digital Heritage.",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx — Kisah Asal-usul Nama Kabupaten Barru, Perjalanan Identitas Kabupaten Barru, Lokasi Keberadaan Aju Berru, dan Taksonomi/Morfologi Aju Berru.",
+      "durationMinutes": 7,
+      "sortOrder": 1
+    },
+    {
+      "id": 5,
+      "slug": "morfologi-aju-berru",
+      "title": "Morfologi Aju Berru",
+      "summary": "Mengenali akar, batang, daun, bunga, buah, dan nilai adaptif Aju Berru.",
+      "body": "Akar: sistem perakaran tunggang (tap root) yang kuat, dengan akar lateral menyebar luas untuk menopang pohon serta membantu penyerapan air dan unsur hara.\n\nBatang: pohon gugur berukuran sedang hingga besar, sekitar 5–25 meter; batang silindris dan tegak, kulit abu-abu hingga cokelat tua, kasar dan pada pohon tua dapat mengelupas. Batang yang terluka dapat mengeluarkan getah kemerahan.\n\nDaun: daun majemuk menyirip ganjil (imparipinnate), umumnya 5–11 anak daun; anak daun bulat telur hingga lonjong, ujung meruncing, dengan pertulangan menyirip.\n\nBunga: bunga kecil berwarna kuning kehijauan, uniseksual, tersusun dalam malai (panicle) atau tandan (raceme), dan dalam sumber disebut biasanya muncul lebih dahulu daripada daun muda.\n\nBuah: buah batu (drupe) berbentuk bulat telur hingga agak lonjong, sekitar 6–12 mm; hijau saat muda dan berubah merah hingga merah keunguan ketika masak, dengan satu biji keras.\n\nNilai adaptif: Karakter morfologi dalam bahan Digital Heritage menggambarkan adaptasi terhadap lingkungan tropis kering: akar tunggang membantu memperoleh air dari lapisan tanah lebih dalam, sifat menggugurkan daun membantu mengurangi kehilangan air pada musim kemarau, tajuk lebar memberi perlindungan dari paparan matahari, dan buah mendukung regenerasi melalui penyebaran biji oleh satwa.",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4: Taksonomi dan Morfologi Aju Berru.",
+      "durationMinutes": 10,
+      "sortOrder": 2
+    },
+    {
+      "id": 2,
+      "slug": "dokumentasi-dan-peta-gis",
+      "title": "Dokumentasi 360° dan Peta GIS",
+      "summary": "Memahami peran panorama 360°, koordinat GPS, dan peta digital dalam dokumentasi lokasi.",
+      "body": "AJUBERRU menghubungkan tiga titik lokasi Aju Berru dengan peta berbasis GIS. Virtual Tour 360° disiapkan untuk media panorama equirectangular lapangan; panorama demonstrasi harus diganti dengan dokumentasi 360° asli sebelum publikasi final.",
+      "sourceReference": "AJUBERRU-BRIN 2026 dan Isi Platform Digital Heritage (1).docx, bagian 3: Lokasi Keberadaan Aju Berru.",
+      "durationMinutes": 8,
+      "sortOrder": 3
+    },
+    {
+      "id": 6,
+      "slug": "kisah-asal-usul-barru",
+      "title": "Kisah Asal-usul Nama Barru",
+      "summary": "Mempelajari narasi La Sarewo, Batu Allantireng, Kerajaan Berru, dan Aju Berru sebagai simbol identitas.",
+      "body": "Dalam bahan Digital Heritage, Aju Berru ditempatkan sebagai simbol sejarah, identitas, persatuan, dan kebijaksanaan. Narasi La Sarewo mengaitkan pohon Aju Berru di sekitar Batu Allantireng/Pallantikang dengan pelantikan raja pertama Kerajaan Berru dan asal-usul penyebutan Berru yang kemudian berkembang menjadi Barru. Narasi ini perlu tetap disajikan bersama rujukan sumber dan proses validasi sejarah/budaya.",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 1: Kisah Asal-usul Nama Kabupaten Barru.",
+      "durationMinutes": 9,
+      "sortOrder": 4
+    },
+    {
+      "id": 3,
+      "slug": "warisan-biokultural",
+      "title": "Warisan Biokultural",
+      "summary": "Hubungan antara biodiversitas, sejarah, budaya, pengetahuan lokal, dan identitas masyarakat.",
+      "body": "Warisan biokultural menghubungkan keanekaragaman hayati dengan cerita, pengetahuan lokal, nilai, praktik, sejarah, dan lanskap sosial-ekologis. Dalam AJUBERRU, Aju Berru didokumentasikan sekaligus sebagai objek biologis dan bagian dari identitas daerah.",
+      "sourceReference": "AJUBERRU-BRIN 2026 dan Isi Platform Digital Heritage (1).docx.",
+      "durationMinutes": 7,
+      "sortOrder": 5
+    },
+    {
+      "id": 4,
+      "slug": "konservasi-digital",
+      "title": "Konservasi Digital dan Partisipasi",
+      "summary": "Peran platform digital dalam edukasi konservasi, dokumentasi jangka panjang, dan partisipasi masyarakat.",
+      "body": "Teknologi digital dapat memperluas akses informasi dan membantu dokumentasi objek yang langka atau terancam. Catatan masyarakat ditinjau pengelola sebelum menjadi fakta publik.",
+      "sourceReference": "AJUBERRU-BRIN 2026, Tinjauan Pustaka dan Metodologi Penelitian.",
+      "durationMinutes": 6,
+      "sortOrder": 6
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "materialId": 1,
+      "phase": "both",
+      "prompt": "Apa tujuan utama platform AJUBERRU?",
+      "options": [
+        "Menjual produk kehutanan",
+        "Mendokumentasikan dan mendukung konservasi serta edukasi Aju Berru",
+        "Menggantikan semua penelitian lapangan",
+        "Menentukan kebijakan pemerintah secara otomatis"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": 2,
+      "materialId": 1,
+      "phase": "both",
+      "prompt": "Berapa lokasi pohon Aju Berru yang dicatat dalam dokumen penelitian?",
+      "options": [
+        "Satu",
+        "Dua",
+        "Tiga",
+        "Sepuluh"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": 9,
+      "materialId": 1,
+      "phase": "both",
+      "prompt": "Berapa lokasi Aju Berru yang dicatat dalam bahan Digital Heritage?",
+      "options": [
+        "Satu",
+        "Dua",
+        "Tiga",
+        "Sepuluh"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": 10,
+      "materialId": 5,
+      "phase": "both",
+      "prompt": "Jenis sistem perakaran apa yang disebut pada Aju Berru?",
+      "options": [
+        "Akar serabut dangkal",
+        "Akar tunggang",
+        "Akar napas",
+        "Akar gantung"
+      ],
+      "sortOrder": 3
+    },
+    {
+      "id": 11,
+      "materialId": 5,
+      "phase": "both",
+      "prompt": "Bagaimana warna buah Aju Berru menurut bahan sumber?",
+      "options": [
+        "Selalu biru",
+        "Hijau saat muda dan merah hingga merah keunguan ketika masak",
+        "Putih sepanjang fase",
+        "Hitam sejak muda"
+      ],
+      "sortOrder": 4
+    },
+    {
+      "id": 3,
+      "materialId": 2,
+      "phase": "both",
+      "prompt": "Teknologi spasial apa yang menjadi bagian dari AJUBERRU?",
+      "options": [
+        "GIS dan koordinat GPS",
+        "Blockchain saja",
+        "Spreadsheet tanpa peta",
+        "Radio analog"
+      ],
+      "sortOrder": 5
+    },
+    {
+      "id": 4,
+      "materialId": 2,
+      "phase": "both",
+      "prompt": "Apa fungsi panorama 360° dalam platform?",
+      "options": [
+        "Menggantikan pemeriksaan ahli",
+        "Memberi pengalaman eksplorasi virtual lokasi",
+        "Menghapus kebutuhan sumber",
+        "Menyembunyikan seluruh informasi"
+      ],
+      "sortOrder": 6
+    },
+    {
+      "id": 12,
+      "materialId": 6,
+      "phase": "both",
+      "prompt": "Siapa tokoh yang disebut dalam kisah asal-usul Kerajaan Berru?",
+      "options": [
+        "La Sarewo",
+        "Sultan Hasanuddin",
+        "Arung Palakka",
+        "Sawerigading"
+      ],
+      "sortOrder": 7
+    },
+    {
+      "id": 13,
+      "materialId": 6,
+      "phase": "both",
+      "prompt": "Apa peran Aju Berru dalam narasi sumber?",
+      "options": [
+        "Hanya komoditas perdagangan",
+        "Saksi simbolik pelantikan dan bagian dari asal-usul nama Berru/Barru",
+        "Tanaman hias tanpa nilai budaya",
+        "Batas administratif modern"
+      ],
+      "sortOrder": 8
+    },
+    {
+      "id": 5,
+      "materialId": 3,
+      "phase": "both",
+      "prompt": "Apa yang dimaksud pendekatan warisan biokultural?",
+      "options": [
+        "Memisahkan budaya dari biodiversitas",
+        "Menghubungkan biodiversitas, budaya, sejarah, dan pengetahuan masyarakat",
+        "Hanya mendata jumlah pohon",
+        "Hanya mempromosikan wisata"
+      ],
+      "sortOrder": 9
+    },
+    {
+      "id": 6,
+      "materialId": 3,
+      "phase": "both",
+      "prompt": "Mengapa sumber dan status validasi penting?",
+      "options": [
+        "Agar informasi yang belum terverifikasi tidak disajikan sebagai fakta final",
+        "Agar halaman menjadi lebih panjang",
+        "Agar semua data bisa dihapus",
+        "Agar pengguna tidak dapat membaca"
+      ],
+      "sortOrder": 10
+    },
+    {
+      "id": 7,
+      "materialId": 4,
+      "phase": "both",
+      "prompt": "Model pengembangan apa yang digunakan dalam penelitian AJUBERRU?",
+      "options": [
+        "Waterfall saja",
+        "ADDIE",
+        "Scrum tanpa evaluasi",
+        "Tidak menggunakan model"
+      ],
+      "sortOrder": 11
+    },
+    {
+      "id": 8,
+      "materialId": 4,
+      "phase": "both",
+      "prompt": "Bagaimana catatan masyarakat sebaiknya diperlakukan?",
+      "options": [
+        "Langsung menjadi fakta publik",
+        "Ditinjau dan diverifikasi sebelum dijadikan data publik",
+        "Selalu dihapus",
+        "Dipublikasikan tanpa persetujuan"
+      ],
+      "sortOrder": 12
+    }
+  ],
+  "media": [
+    {
+      "id": 12,
+      "treeCode": null,
+      "treeName": null,
+      "category": "location-figure",
+      "title": "Gambar 1. Lokasi Penemuan Aju Berru",
+      "altText": "Tiga foto lokasi penemuan Aju Berru: Kelurahan Sepe’e, Taman Colliq Pujie, dan Taman Kantor Dinas Kehutanan Kabupaten Barru.",
+      "caption": "Dokumentasi tiga lokasi Aju Berru yang dicantumkan pada Pendahuluan AJUBERRU-BRIN.",
+      "url": "/images/locations/gambar-1-lokasi-penemuan-aju-berru.jpg",
+      "mimeType": "image/jpeg",
+      "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+      "license": "Penggunaan untuk dokumentasi penelitian AJUBERRU; hak publikasi perlu diverifikasi sebelum produksi final",
+      "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru.",
+      "capturedAt": null
+    },
+    {
+      "id": 7,
+      "treeCode": "AB-BRR-003",
+      "treeName": "Taman Kantor Dinas Kehutanan",
+      "category": "location-reference",
+      "title": "Lokasi Aju Berru — Taman Kantor Dinas Kehutanan",
+      "altText": "Dokumentasi lokasi pohon Aju Berru di Taman Kantor Dinas Kehutanan Kabupaten Barru.",
+      "caption": "Foto pengenal lokasi Taman Kantor Dinas Kehutanan yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+      "url": "/images/locations/lokasi-dinas-kehutanan.jpg",
+      "mimeType": "image/jpeg",
+      "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+      "license": "Penggunaan untuk dokumentasi penelitian AJUBERRU; hak publikasi perlu diverifikasi sebelum produksi final",
+      "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru.",
+      "capturedAt": null
+    },
+    {
+      "id": 6,
+      "treeCode": "AB-BRR-002",
+      "treeName": "Taman Colliq Pujie",
+      "category": "location-reference",
+      "title": "Lokasi Aju Berru — Taman Colliq Pujie",
+      "altText": "Dokumentasi lokasi Aju Berru di Taman Colliq Pujie.",
+      "caption": "Foto pengenal lokasi Taman Colliq Pujie yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+      "url": "/images/locations/lokasi-colliq-pujie.jpg",
+      "mimeType": "image/jpeg",
+      "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+      "license": "Penggunaan untuk dokumentasi penelitian AJUBERRU; hak publikasi perlu diverifikasi sebelum produksi final",
+      "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru.",
+      "capturedAt": null
+    },
+    {
+      "id": 5,
+      "treeCode": "AB-BRR-001",
+      "treeName": "Kelurahan Sepe’e",
+      "category": "location-reference",
+      "title": "Lokasi Aju Berru — Kelurahan Sepe’e",
+      "altText": "Dokumentasi lokasi pohon Aju Berru di Kelurahan Sepe’e.",
+      "caption": "Foto pengenal lokasi Kelurahan Sepe’e yang dipotong dari Gambar 1. Lokasi Penemuan Aju Berru pada Pendahuluan.",
+      "url": "/images/locations/lokasi-sepee.jpg",
+      "mimeType": "image/jpeg",
+      "credit": "Dokumentasi pada AJUBERRU-BRIN 2026; nama fotografer tidak dicantumkan pada file sumber",
+      "license": "Penggunaan untuk dokumentasi penelitian AJUBERRU; hak publikasi perlu diverifikasi sebelum produksi final",
+      "sourceReference": "AJUBERRU-BRIN-1(6).pdf, Pendahuluan halaman 1, Gambar 1. Lokasi Penemuan Aju Berru.",
+      "capturedAt": null
+    },
+    {
+      "id": 4,
+      "treeCode": null,
+      "treeName": null,
+      "category": "morphology-leaf",
+      "title": "Daun Aju Berru",
+      "altText": "Helaian anak daun Aju Berru berwarna hijau dengan tulang daun terlihat jelas.",
+      "caption": "Referensi visual daun Aju Berru. Bahan sumber menjelaskan daun majemuk menyirip ganjil dengan anak daun bulat telur hingga lonjong dan ujung meruncing.",
+      "url": "/images/morphology/aju-berru-daun.jpeg",
+      "mimeType": "image/jpeg",
+      "credit": "Bahan Digital Heritage yang diberikan untuk proyek AJUBERRU",
+      "license": "Atribusi/hak penggunaan perlu dikonfirmasi sebelum publikasi produksi final",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4.3 Daun.",
+      "capturedAt": null
+    },
+    {
+      "id": 3,
+      "treeCode": null,
+      "treeName": null,
+      "category": "morphology-trunk",
+      "title": "Batang Aju Berru",
+      "altText": "Permukaan kulit batang Aju Berru bertekstur kasar.",
+      "caption": "Referensi visual kulit batang Aju Berru. Bahan sumber menjelaskan kulit batang abu-abu hingga cokelat tua, kasar, dan dapat mengelupas pada pohon tua.",
+      "url": "/images/morphology/aju-berru-batang.jpeg",
+      "mimeType": "image/jpeg",
+      "credit": "Bahan Digital Heritage yang diberikan untuk proyek AJUBERRU",
+      "license": "Atribusi/hak penggunaan perlu dikonfirmasi sebelum publikasi produksi final",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4.2 Batang.",
+      "capturedAt": null
+    },
+    {
+      "id": 2,
+      "treeCode": null,
+      "treeName": null,
+      "category": "morphology-fruit",
+      "title": "Buah Aju Berru",
+      "altText": "Tandan buah Aju Berru berwarna hijau.",
+      "caption": "Referensi visual buah Aju Berru. Bahan sumber menjelaskan buah batu berbentuk bulat telur hingga agak lonjong, hijau saat muda.",
+      "url": "/images/morphology/aju-berru-buah.jpeg",
+      "mimeType": "image/jpeg",
+      "credit": "Bahan Digital Heritage yang diberikan untuk proyek AJUBERRU",
+      "license": "Atribusi/hak penggunaan perlu dikonfirmasi sebelum publikasi produksi final",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4.5 Buah.",
+      "capturedAt": null
+    },
+    {
+      "id": 1,
+      "treeCode": null,
+      "treeName": null,
+      "category": "morphology-flower",
+      "title": "Bunga Aju Berru",
+      "altText": "Bunga Aju Berru berukuran kecil berwarna kuning kehijauan.",
+      "caption": "Referensi visual bunga Aju Berru. Bahan sumber menjelaskan bunga kecil, kuning kehijauan, uniseksual, tersusun dalam malai atau tandan.",
+      "url": "/images/morphology/aju-berru-bunga.jpeg",
+      "mimeType": "image/jpeg",
+      "credit": "Bahan Digital Heritage yang diberikan untuk proyek AJUBERRU",
+      "license": "Atribusi/hak penggunaan perlu dikonfirmasi sebelum publikasi produksi final",
+      "sourceReference": "Isi Platform Digital Heritage (1).docx, bagian 4.4 Bunga.",
+      "capturedAt": null
+    }
+  ],
+  "project": {
+    "scientificName": "Lannea coromandelica",
+    "method": "Research and Development (R&D) — ADDIE",
+    "researchPeriod": "Juli–Agustus 2026",
+    "researchLocation": "Kabupaten Barru dan Laboratorium Komputer MAN 1 Barru",
+    "contentNotice": "Konten yang belum memiliki sumber lapangan atau validasi ahli ditandai secara eksplisit di dalam aplikasi."
+  }
+}
