@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ikon AJUBERRU">
+  <rect width="512" height="512" rx="112" fill="#174A3A"/>
+  <circle cx="256" cy="230" r="132" fill="#F6F1E7" opacity=".12"/>
+  <path d="M256 92c-73 45-122 110-122 180 0 66 52 119 116 119s116-53 116-119c0-70-45-135-110-180Z" fill="#6F9B61"/>
+  <path d="M255 158c-6 90-5 168 3 257M257 237c-34-21-58-43-78-70M256 274c43-22 72-46 94-74" fill="none" stroke="#F6F1E7" stroke-width="22" stroke-linecap="round"/>
+  <path d="M181 414h150" stroke="#C49A4A" stroke-width="24" stroke-linecap="round"/>
+</svg>
